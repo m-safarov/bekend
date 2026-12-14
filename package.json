@@ -1,0 +1,10 @@
+{
+  "name": "bekend",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "password": "node src/set-password.js",
+    "test": "node --test"
+  }
+}
